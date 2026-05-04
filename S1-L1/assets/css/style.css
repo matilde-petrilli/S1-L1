@@ -1,0 +1,88 @@
+
+    * {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  
+}
+
+/*STRISCIA DI PRESENTAZIONE*/
+.striscia {
+    background-color: pink;
+     display: flex;
+  align-items: center; 
+  gap: 10px;
+  margin-top: 80px;
+  position: relative;
+  height: 200px;
+}
+
+/*posso chiarala direttamene con il suo nome perchè c'è solo questa*/
+img {
+    width: 250px;
+    margin-left: 100px;
+position: absolute;
+margin-top: -120px;
+height: 300px;
+
+}
+
+.presentazione{
+    margin-left: 450px;
+}
+
+.main{
+  margin-top:150px;
+  display: flex;
+  justify-content: space-around; 
+  text-align: center;
+}
+.spazio{
+    margin-top:30px;
+}
+
+h4{
+    color:#FFC0CB;
+}
+
+.liste{
+    margin-left:200px;
+    text-align:start;
+}
+
+footer{
+    background-color: pink;
+    margin-top:100px;
+  height: 100px;
+  text-align: center;
+  padding :30px;
+}
+
+
+
+
+table {
+  width: 50%;
+  border-collapse: collapse;
+  font-family: Arial, sans-serif;
+  background: #f9f9f9;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+ margin:auto;
+ margin-top: 40px;;
+}
+
+table th {
+  background: pink;
+  color: white;
+  text-align: left;
+  padding: 12px;
+  font-size: 18px;
+  
+}
+
+table td {
+  padding: 12px;
+  border-bottom: 1px solid #ddd;
+}
